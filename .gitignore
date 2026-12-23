@@ -1,0 +1,47 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS metadata
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Raw datasets & preprocessed caches (download from official repositories)
+data_raw/
+data_cache/
+*.mat
+*.tdms
+*.tdms_index
+*.npz
+*.csv
+!outputs/tables/*.csv
+
+# Large model weights, ONNX graphs & TensorRT engines
+outputs/checkpoints/
+outputs/logs/
+deploy_orin/onnx/
+deploy_orin/*.npz
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.engine
+*.plan
+*.cache
+
+# Local secrets & environment files
+.env
+*.pem
+*.key
