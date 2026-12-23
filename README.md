@@ -239,7 +239,6 @@ If you find this repository helpful in your research, please consider citing our
 @article{xia2026reprgnet,
   title   = {{RepRG-Net}: A Reparameterized Prototype-Guided Reliability-Gated Network for Real-Time Edge Multimodal Fault Diagnosis},
   author  = {Xia, Tian and Zhou, Lanju and Quan, Lihong},
-  journal = {International Journal of Systems Science},
   year    = {2026},
   note    = {Under review}
 }
