@@ -221,13 +221,6 @@ See [`deploy_orin/README.md`](deploy_orin/README.md) for TensorRT 10.7 compilati
 
 ---
 
-## 🔒 Pre-Push Sanitization Check
-
-Before pushing local modifications to GitHub, run the built-in leak audit script to verify that no absolute local paths, private IP addresses, or large binaries are tracked:
-
-```bash
-python scripts/sanitize_and_audit.py --fix
-```
 
 ---
 
